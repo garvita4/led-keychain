@@ -1,0 +1,14 @@
+Part,What It's For,Qty,Unit Price (USD),Total (USD),Vendor,Link
+"Custom 2-Layer PCB (100x100 mm)","Main PCB for the 10x10 LED matrix keychain",1,27.00,27.00,Zbotic,https://zbotic.in/pcb-manufacturing/
+"ESP32-WROOM-32E (8MB) (U1)","Main Wi-Fi/BLE microcontroller running the LED matrix patterns",1,3.89,3.89,Robu.in,https://robu.in/product/espressif-esp32-wroom-32e-8m-64mbit-flash-wifi-bluetooth-module/
+"74HC595D (SOIC-16) (U2-U4)","8-bit shift registers driving the 10x10 LED matrix rows and columns",3,0.21,0.63,Robu.in,https://robu.in/product/74hc595d118-nexperia-shift-register-74hc595-serial-to-parallel-serial-to-serial-1-element-8-bit-soic-16-pins/
+"AP2112K-3.3TRG1 (SOT-23-5) (U5)","3.3V LDO voltage regulator for the ESP32 and shift registers",1,0.25,0.25,Robu.in,https://robu.in/product/ap2112k-3-3trg1-diodes-inc-ldo-fixed-3-3v-0-6a-40-to-85deg-c/
+"MCP73831T-2ACI/OT (SOT-23-5) (U6)","Single-cell 4.2V LiPo battery charger IC",1,1.59,1.59,Robu.in,https://robu.in/product/mcp73831t-2aci-ot-4-2v-500ma-single-cell-li-ion-li-polymer-battery-charge-management-controller-5-pin-sot-23-microchip-technology/
+"0805 SMD Single-Color LEDs (D1-D100, D102)","10x10 LED display matrix (100) + charge status indicator (1)",101,0.01,1.01,Robu.in,https://robu.in/product/0805-surface-mount-led-green-50-pcs/
+"0805 SMD Resistors & Capacitors (R1-R15, C1-C10)","220ohm x10, 5.1k x2, 10k x1, 4.7k x1, 1k x1 resistors; 10uF x4, 4.7uF x1, 100nF x5 caps",1,0.30,0.30,Robu.in,https://robu.in/product/100nf-0805-surface-mount-multilayer-ceramic-capacitor-pack-of-40/
+"USB-C 6-Pin Power-Only Receptacle (J1)","5V USB-C power input for charging",1,0.04,0.04,Robu.in,https://robu.in/product/usb-3-1-type-c-6-pin-for-power-charging-reversible-connector-pack-of-5/
+"JST B2B-PH-K-S (2-Pin, 2.0mm) (J2)","Vertical 2-pin JST-PH connector for 3.7V LiPo battery",1,0.09,0.09,Robu.in,https://robu.in/product/b2b-ph-k-slfsn-jst-1x2p-2p-ph-tin-2-25%25e2%2584%258385%25e2%2584%2583-2a-1-2mm-brass-straight-pluginp2mm-wire-to-board-connector-rohs/
+"2.54mm 40-Pin Male Header Kit (J3)","Breakable 2.54mm male header (snapped to 1x4 for UART flashing)",1,2.37,2.37,Robu.in,https://robu.in/product/pcb-male-header-40-pin-kit-6-colours-5pcs-each/
+"3x6x2.5 mm SMD Tactile Switch (SW1-SW6)","BOOT button (SW1) + 5 pattern/brightness control buttons (SW2-SW6)",6,0.03,0.18,Robu.in,https://robu.in/product/362-5mm-tactile-push-button-switch-20pcs/
+"MSK-12C02 SMD SPDT Slide Switch (SW7)","Main power ON/OFF slide switch",1,0.08,0.08,Evelta,https://evelta.com/2-positions-7pin-1p2t-spdt-slide-switch/
+"Total","","","",37.43,"",""
