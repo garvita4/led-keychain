@@ -1,0 +1,14 @@
+Item,Qty,Supplier,Cost/item,Total Cost,link
+ESP32-WROOM-32E,1,lcsc,$3.20,$3.20,https://www.lcsc.com/search?q=ESP32-WROOM-32E
+74HC595D (SOIC-16),3,lcsc,$0.08,$0.24,https://www.lcsc.com/search?q=74HC595D%20SOIC-16
+AP2112K-3.3TRG1 (SOT-23-5),1,lcsc,$0.12,$0.12,https://www.lcsc.com/search?q=AP2112K-3.3TRG1
+MCP73831T-2ACI/OT (SOT-23-5),1,lcsc,$0.45,$0.45,https://www.lcsc.com/search?q=MCP73831T-2ACI%2FOT
+0805 SMD Single-Color LED,101,lcsc,$0.01,$1.01,https://www.lcsc.com/search?q=0805%20LED
+0805 SMD Resistors & Capacitors Pack,1,lcsc,$0.50,$0.50,https://www.lcsc.com/search?q=0805%20resistor
+HRO TYPE-C-31-M-17 (6-Pin USB-C),1,lcsc,$0.15,$0.15,https://www.lcsc.com/search?q=TYPE-C-31-M-17
+"JST B2B-PH-K-S (2-Pin, 2.0mm)",1,lcsc,$0.10,$0.10,https://www.lcsc.com/search?q=B2B-PH-K-S
+1×4 Pin Header (2.54mm Vertical),1,lcsc,$0.05,$0.05,https://www.lcsc.com/search?q=2.54mm%201x4%20pin%20header
+C&K RS-282G05A3-SM RT Tactile Switch,6,lcsc,$0.25,$1.50,https://www.lcsc.com/search?q=RS-282G05A3
+C&K PCM12SMTR SPDT Slide Switch,1,lcsc,$0.40,$0.40,https://www.lcsc.com/search?q=PCM12SMTR
+pcb,1,zbotic,$11.00,$11.00,https://zbotic.in/pcb-manufacturing/
+Estimated total shipping,1,,,$0.00,
